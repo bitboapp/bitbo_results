@@ -143,7 +143,7 @@
       "timestamp": 1795887000,
       "homeScore": 2,
       "awayScore": 3,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 395,
@@ -152,9 +152,9 @@
       "awayTeam": "Lille",
       "awayFlag": "✈️",
       "timestamp": 1795895100,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 396,
@@ -163,9 +163,9 @@
       "awayTeam": "Lorient",
       "awayFlag": "✈️",
       "timestamp": 1795895100,
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 397,
@@ -174,9 +174,9 @@
       "awayTeam": "Genoa",
       "awayFlag": "✈️",
       "timestamp": 1795895100,
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 398,
@@ -185,9 +185,9 @@
       "awayTeam": "Vitoria Alava",
       "awayFlag": "✈️",
       "timestamp": 1795896000,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 2,
+      "isFinished": true
     },
     {
       "id": 399,

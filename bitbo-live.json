@@ -196,9 +196,9 @@
       "awayTeam": "Merseyside Red",
       "awayFlag": "✈️",
       "timestamp": 1795953600,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 400,
@@ -207,9 +207,9 @@
       "awayTeam": "Amsterdam",
       "awayFlag": "✈️",
       "timestamp": 1795959000,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 401,
@@ -219,8 +219,8 @@
       "awayFlag": "✈️",
       "timestamp": 1795960800,
       "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "awayScore": 2,
+      "isFinished": true
     },
     {
       "id": 402,
@@ -231,7 +231,7 @@
       "timestamp": 1795960800,
       "homeScore": 0,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 403,
@@ -240,9 +240,9 @@
       "awayTeam": "Catalonia Blue Red",
       "awayFlag": "✈️",
       "timestamp": 1795965300,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 5,
+      "isFinished": true
     },
     {
       "id": 404,
@@ -251,9 +251,9 @@
       "awayTeam": "Erzurum",
       "awayFlag": "✈️",
       "timestamp": 1795968000,
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 405,
@@ -262,9 +262,9 @@
       "awayTeam": "Manchester Blue",
       "awayFlag": "✈️",
       "timestamp": 1795969800,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 2,
+      "isFinished": true
     },
     {
       "id": 406,
@@ -273,9 +273,9 @@
       "awayTeam": "Monza",
       "awayFlag": "✈️",
       "timestamp": 1795971600,
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 407,
@@ -284,9 +284,9 @@
       "awayTeam": "Leverkusen",
       "awayFlag": "✈️",
       "timestamp": 1795977000,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 2,
+      "isFinished": true
     },
     {
       "id": 408,
@@ -295,9 +295,9 @@
       "awayTeam": "Rio",
       "awayFlag": "✈️",
       "timestamp": 1795978800,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 2,
+      "isFinished": true
     },
     {
       "id": 409,
@@ -306,9 +306,9 @@
       "awayTeam": "Monaco",
       "awayFlag": "✈️",
       "timestamp": 1795981500,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 3,
+      "isFinished": true
     },
     {
       "id": 410,
@@ -317,9 +317,9 @@
       "awayTeam": "Turin Black White",
       "awayFlag": "✈️",
       "timestamp": 1795981500,
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 411,
@@ -328,7 +328,7 @@
       "awayTeam": "Curitiba",
       "awayFlag": "✈️",
       "timestamp": 1795987800,
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
       "isFinished": false
     },
@@ -340,8 +340,8 @@
       "awayFlag": "✈️",
       "timestamp": 1795914000,
       "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "awayScore": 1,
+      "isFinished": true
     }
   ]
 }

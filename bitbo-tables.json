@@ -1446,11 +1446,21 @@
                     "drawn": 9,
                     "lost": 12,
                     "goalsFor": 56,
-                    "goalsAgainst": 49,
-                    "goalDifference": 7,
+                    "goalsAgainst": 50,
+                    "goalDifference": 6,
                     "points": 57,
-                    "form": "WLLLD",
+                    "form": "LWLLL",
                     "lastMatches": [
+                        {
+                            "opponent": "Mirassol",
+                            "homeAway": "away",
+                            "score": "0-3",
+                            "goalsFor": 0,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795987800,
+                            "sourceMatchId": "5103728"
+                        },
                         {
                             "opponent": "Belem",
                             "homeAway": "home",
@@ -1490,16 +1500,6 @@
                             "result": "L",
                             "timestamp": 1793320200,
                             "sourceMatchId": "5103690"
-                        },
-                        {
-                            "opponent": "Salvador City",
-                            "homeAway": "away",
-                            "score": "1-1",
-                            "goalsFor": 1,
-                            "goalsAgainst": 1,
-                            "result": "D",
-                            "timestamp": 1792870200,
-                            "sourceMatchId": "5103682"
                         }
                     ]
                 },
@@ -1570,71 +1570,6 @@
                 },
                 {
                     "rank": 7,
-                    "teamName": "Belo Horizonte",
-                    "played": 37,
-                    "won": 14,
-                    "drawn": 11,
-                    "lost": 12,
-                    "goalsFor": 45,
-                    "goalsAgainst": 41,
-                    "goalDifference": 4,
-                    "points": 53,
-                    "form": "DDLLL",
-                    "lastMatches": [
-                        {
-                            "opponent": "Sao Paulo District",
-                            "homeAway": "home",
-                            "score": "1-1",
-                            "goalsFor": 1,
-                            "goalsAgainst": 1,
-                            "result": "D",
-                            "timestamp": 1795647600,
-                            "sourceMatchId": "5103719"
-                        },
-                        {
-                            "opponent": "Mirassol",
-                            "homeAway": "away",
-                            "score": "0-0",
-                            "goalsFor": 0,
-                            "goalsAgainst": 0,
-                            "result": "D",
-                            "timestamp": 1794691800,
-                            "sourceMatchId": "5103708"
-                        },
-                        {
-                            "opponent": "Rio City",
-                            "homeAway": "away",
-                            "score": "0-1",
-                            "goalsFor": 0,
-                            "goalsAgainst": 1,
-                            "result": "L",
-                            "timestamp": 1793838600,
-                            "sourceMatchId": "5103695"
-                        },
-                        {
-                            "opponent": "Belo Horizonte City",
-                            "homeAway": "home",
-                            "score": "0-1",
-                            "goalsFor": 0,
-                            "goalsAgainst": 1,
-                            "result": "L",
-                            "timestamp": 1793313000,
-                            "sourceMatchId": "5103689"
-                        },
-                        {
-                            "opponent": "Rio",
-                            "homeAway": "away",
-                            "score": "2-3",
-                            "goalsFor": 2,
-                            "goalsAgainst": 3,
-                            "result": "L",
-                            "timestamp": 1793055600,
-                            "sourceMatchId": "5103674"
-                        }
-                    ]
-                },
-                {
-                    "rank": 8,
                     "teamName": "Santos",
                     "played": 37,
                     "won": 14,
@@ -1699,6 +1634,71 @@
                     ]
                 },
                 {
+                    "rank": 8,
+                    "teamName": "Belo Horizonte",
+                    "played": 37,
+                    "won": 14,
+                    "drawn": 10,
+                    "lost": 13,
+                    "goalsFor": 45,
+                    "goalsAgainst": 43,
+                    "goalDifference": 2,
+                    "points": 52,
+                    "form": "LDDLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Rio Metro",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795991400,
+                            "sourceMatchId": "5103729"
+                        },
+                        {
+                            "opponent": "Sao Paulo District",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795647600,
+                            "sourceMatchId": "5103719"
+                        },
+                        {
+                            "opponent": "Mirassol",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1794691800,
+                            "sourceMatchId": "5103708"
+                        },
+                        {
+                            "opponent": "Rio City",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793838600,
+                            "sourceMatchId": "5103695"
+                        },
+                        {
+                            "opponent": "Belo Horizonte City",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793313000,
+                            "sourceMatchId": "5103689"
+                        }
+                    ]
+                },
+                {
                     "rank": 9,
                     "teamName": "RB Bragantino",
                     "played": 37,
@@ -1709,8 +1709,18 @@
                     "goalsAgainst": 42,
                     "goalDifference": 4,
                     "points": 50,
-                    "form": "WLWWL",
+                    "form": "LWLWW",
                     "lastMatches": [
+                        {
+                            "opponent": "Porto Alegre",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795987800,
+                            "sourceMatchId": "5103730"
+                        },
                         {
                             "opponent": "Rio Metro",
                             "homeAway": "home",
@@ -1750,21 +1760,76 @@
                             "result": "W",
                             "timestamp": 1793226600,
                             "sourceMatchId": "5103688"
-                        },
-                        {
-                            "opponent": "Sao Paulo",
-                            "homeAway": "away",
-                            "score": "0-2",
-                            "goalsFor": 0,
-                            "goalsAgainst": 2,
-                            "result": "L",
-                            "timestamp": 1792877400,
-                            "sourceMatchId": "5103677"
                         }
                     ]
                 },
                 {
                     "rank": 10,
+                    "teamName": "Rio Metro",
+                    "played": 37,
+                    "won": 14,
+                    "drawn": 8,
+                    "lost": 15,
+                    "goalsFor": 49,
+                    "goalsAgainst": 52,
+                    "goalDifference": -3,
+                    "points": 50,
+                    "form": "WLWWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Belo Horizonte",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795991400,
+                            "sourceMatchId": "5103729"
+                        },
+                        {
+                            "opponent": "RB Bragantino",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795386600,
+                            "sourceMatchId": "5103718"
+                        },
+                        {
+                            "opponent": "Porto Alegre",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795127400,
+                            "sourceMatchId": "5103705"
+                        },
+                        {
+                            "opponent": "Chapeco",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794699000,
+                            "sourceMatchId": "5103573"
+                        },
+                        {
+                            "opponent": "Curitiba",
+                            "homeAway": "away",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793831400,
+                            "sourceMatchId": "5103701"
+                        }
+                    ]
+                },
+                {
+                    "rank": 11,
                     "teamName": "Sao Paulo City",
                     "played": 37,
                     "won": 13,
@@ -1825,71 +1890,6 @@
                             "result": "L",
                             "timestamp": 1793233800,
                             "sourceMatchId": "5103692"
-                        }
-                    ]
-                },
-                {
-                    "rank": 11,
-                    "teamName": "Rio Metro",
-                    "played": 37,
-                    "won": 13,
-                    "drawn": 9,
-                    "lost": 15,
-                    "goalsFor": 47,
-                    "goalsAgainst": 52,
-                    "goalDifference": -5,
-                    "points": 48,
-                    "form": "LWWWL",
-                    "lastMatches": [
-                        {
-                            "opponent": "RB Bragantino",
-                            "homeAway": "away",
-                            "score": "0-1",
-                            "goalsFor": 0,
-                            "goalsAgainst": 1,
-                            "result": "L",
-                            "timestamp": 1795386600,
-                            "sourceMatchId": "5103718"
-                        },
-                        {
-                            "opponent": "Porto Alegre",
-                            "homeAway": "home",
-                            "score": "2-1",
-                            "goalsFor": 2,
-                            "goalsAgainst": 1,
-                            "result": "W",
-                            "timestamp": 1795127400,
-                            "sourceMatchId": "5103705"
-                        },
-                        {
-                            "opponent": "Chapeco",
-                            "homeAway": "away",
-                            "score": "2-0",
-                            "goalsFor": 2,
-                            "goalsAgainst": 0,
-                            "result": "W",
-                            "timestamp": 1794699000,
-                            "sourceMatchId": "5103573"
-                        },
-                        {
-                            "opponent": "Curitiba",
-                            "homeAway": "away",
-                            "score": "3-1",
-                            "goalsFor": 3,
-                            "goalsAgainst": 1,
-                            "result": "W",
-                            "timestamp": 1793831400,
-                            "sourceMatchId": "5103701"
-                        },
-                        {
-                            "opponent": "Rio",
-                            "homeAway": "home",
-                            "score": "1-4",
-                            "goalsFor": 1,
-                            "goalsAgainst": 4,
-                            "result": "L",
-                            "timestamp": 1793314800,
-                            "sourceMatchId": "5103685"
                         }
                     ]
                 },
@@ -2034,8 +2034,18 @@
                     "goalsAgainst": 44,
                     "goalDifference": 0,
                     "points": 44,
-                    "form": "DWDWL",
+                    "form": "WDWDW",
                     "lastMatches": [
+                        {
+                            "opponent": "Porto Alegre City",
+                            "homeAway": "home",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795987800,
+                            "sourceMatchId": "5103727"
+                        },
                         {
                             "opponent": "Belo Horizonte",
                             "homeAway": "away",
@@ -2075,16 +2085,6 @@
                             "result": "W",
                             "timestamp": 1793401200,
                             "sourceMatchId": "5103687"
-                        },
-                        {
-                            "opponent": "Rio Metro",
-                            "homeAway": "away",
-                            "score": "2-3",
-                            "goalsFor": 2,
-                            "goalsAgainst": 3,
-                            "result": "L",
-                            "timestamp": 1792877400,
-                            "sourceMatchId": "5103675"
                         }
                     ]
                 },
@@ -2095,12 +2095,22 @@
                     "won": 11,
                     "drawn": 11,
                     "lost": 15,
-                    "goalsFor": 41,
+                    "goalsFor": 42,
                     "goalsAgainst": 49,
-                    "goalDifference": -8,
+                    "goalDifference": -7,
                     "points": 44,
-                    "form": "LDWLD",
+                    "form": "WLDWL",
                     "lastMatches": [
+                        {
+                            "opponent": "Curitiba",
+                            "homeAway": "home",
+                            "score": "3-0",
+                            "goalsFor": 3,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795987800,
+                            "sourceMatchId": "5103728"
+                        },
                         {
                             "opponent": "Rio District",
                             "homeAway": "away",
@@ -2140,16 +2150,6 @@
                             "result": "L",
                             "timestamp": 1793401200,
                             "sourceMatchId": "5103687"
-                        },
-                        {
-                            "opponent": "Sao Paulo City",
-                            "homeAway": "home",
-                            "score": "1-1",
-                            "goalsFor": 1,
-                            "goalsAgainst": 1,
-                            "result": "D",
-                            "timestamp": 1792870200,
-                            "sourceMatchId": "5103678"
                         }
                     ]
                 },
@@ -2229,8 +2229,18 @@
                     "goalsAgainst": 49,
                     "goalDifference": -7,
                     "points": 41,
-                    "form": "LLWLW",
+                    "form": "WLLWL",
                     "lastMatches": [
+                        {
+                            "opponent": "RB Bragantino",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795987800,
+                            "sourceMatchId": "5103730"
+                        },
                         {
                             "opponent": "Salvador City",
                             "homeAway": "home",
@@ -2270,16 +2280,6 @@
                             "result": "L",
                             "timestamp": 1793226600,
                             "sourceMatchId": "5103684"
-                        },
-                        {
-                            "opponent": "Rio City",
-                            "homeAway": "home",
-                            "score": "3-0",
-                            "goalsFor": 3,
-                            "goalsAgainst": 0,
-                            "result": "W",
-                            "timestamp": 1792870200,
-                            "sourceMatchId": "5103680"
                         }
                     ]
                 },
@@ -2294,8 +2294,18 @@
                     "goalsAgainst": 50,
                     "goalDifference": -9,
                     "points": 41,
-                    "form": "WDLWW",
+                    "form": "LWDLW",
                     "lastMatches": [
+                        {
+                            "opponent": "Sao Paulo District",
+                            "homeAway": "away",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795987800,
+                            "sourceMatchId": "5103727"
+                        },
                         {
                             "opponent": "Santos",
                             "homeAway": "away",
@@ -2335,16 +2345,6 @@
                             "result": "W",
                             "timestamp": 1793320200,
                             "sourceMatchId": "5103690"
-                        },
-                        {
-                            "opponent": "Curitiba City",
-                            "homeAway": "away",
-                            "score": "1-0",
-                            "goalsFor": 1,
-                            "goalsAgainst": 0,
-                            "result": "W",
-                            "timestamp": 1793053800,
-                            "sourceMatchId": "5103681"
                         }
                     ]
                 },
@@ -5042,6 +5042,16 @@
                     "form": "WWWWW",
                     "lastMatches": [
                         {
+                            "opponent": "Gimnasia LP",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795995000,
+                            "sourceMatchId": "1000024766"
+                        },
+                        {
                             "opponent": "Independiente Rivadavia",
                             "homeAway": "home",
                             "score": "2-0",
@@ -5080,16 +5090,6 @@
                             "result": "W",
                             "timestamp": 1792958400,
                             "sourceMatchId": "1000019596"
-                        },
-                        {
-                            "opponent": "Cordoba",
-                            "homeAway": "home",
-                            "score": "2-1",
-                            "goalsFor": 2,
-                            "goalsAgainst": 1,
-                            "result": "W",
-                            "timestamp": 1792197000,
-                            "sourceMatchId": "1000019575"
                         }
                     ]
                 },
@@ -6022,6 +6022,16 @@
                     "form": "WWWWW",
                     "lastMatches": [
                         {
+                            "opponent": "La Plata City",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795995000,
+                            "sourceMatchId": "1000024766"
+                        },
+                        {
                             "opponent": "Mendoza City",
                             "homeAway": "home",
                             "score": "2-0",
@@ -6060,16 +6070,6 @@
                             "result": "W",
                             "timestamp": 1792958400,
                             "sourceMatchId": "1000019596"
-                        },
-                        {
-                            "opponent": "Talleres",
-                            "homeAway": "home",
-                            "score": "2-1",
-                            "goalsFor": 2,
-                            "goalsAgainst": 1,
-                            "result": "W",
-                            "timestamp": 1792197000,
-                            "sourceMatchId": "1000019575"
                         }
                     ]
                 },
@@ -16200,6 +16200,3531 @@
                             "result": "D",
                             "timestamp": 1792782000,
                             "sourceMatchId": "5868101"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "leagueName": "Portugal 🇵🇹",
+            "standings": [
+                {
+                    "rank": 1,
+                    "teamName": "Porto",
+                    "played": 12,
+                    "won": 12,
+                    "drawn": 0,
+                    "lost": 0,
+                    "goalsFor": 29,
+                    "goalsAgainst": 5,
+                    "goalDifference": 24,
+                    "points": 36,
+                    "form": "WWWWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Lisbon City",
+                            "homeAway": "home",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795984200,
+                            "sourceMatchId": "5887687"
+                        },
+                        {
+                            "opponent": "Guimaraes",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794160800,
+                            "sourceMatchId": "5887680"
+                        },
+                        {
+                            "opponent": "Estoril",
+                            "homeAway": "home",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793478600,
+                            "sourceMatchId": "5887670"
+                        },
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792870200,
+                            "sourceMatchId": "5887657"
+                        },
+                        {
+                            "opponent": "Funchal Marítimo",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1791651600,
+                            "sourceMatchId": "5887650"
+                        }
+                    ]
+                },
+                {
+                    "rank": 2,
+                    "teamName": "Lisbon Red",
+                    "played": 11,
+                    "won": 9,
+                    "drawn": 1,
+                    "lost": 1,
+                    "goalsFor": 30,
+                    "goalsAgainst": 10,
+                    "goalDifference": 20,
+                    "points": 28,
+                    "form": "WWWWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Amadora",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1794169800,
+                            "sourceMatchId": "5887673"
+                        },
+                        {
+                            "opponent": "Alverca",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793650500,
+                            "sourceMatchId": "5887671"
+                        },
+                        {
+                            "opponent": "Ponta Delgada",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793040300,
+                            "sourceMatchId": "5887660"
+                        },
+                        {
+                            "opponent": "Guimaraes",
+                            "homeAway": "home",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1791738000,
+                            "sourceMatchId": "5887653"
+                        },
+                        {
+                            "opponent": "Porto",
+                            "homeAway": "away",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1789932600,
+                            "sourceMatchId": "5887641"
+                        }
+                    ]
+                },
+                {
+                    "rank": 3,
+                    "teamName": "Lisbon City",
+                    "played": 12,
+                    "won": 7,
+                    "drawn": 3,
+                    "lost": 2,
+                    "goalsFor": 24,
+                    "goalsAgainst": 13,
+                    "goalDifference": 11,
+                    "points": 24,
+                    "form": "LWWLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Porto",
+                            "homeAway": "away",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795984200,
+                            "sourceMatchId": "5887687"
+                        },
+                        {
+                            "opponent": "Moreira",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794083400,
+                            "sourceMatchId": "5887679"
+                        },
+                        {
+                            "opponent": "Lisbon District",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793391300,
+                            "sourceMatchId": "5887666"
+                        },
+                        {
+                            "opponent": "Viseu",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1792960200,
+                            "sourceMatchId": "5887661"
+                        },
+                        {
+                            "opponent": "Braga",
+                            "homeAway": "away",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1791573300,
+                            "sourceMatchId": "5887647"
+                        }
+                    ]
+                },
+                {
+                    "rank": 4,
+                    "teamName": "Ponta Delgada",
+                    "played": 12,
+                    "won": 7,
+                    "drawn": 3,
+                    "lost": 2,
+                    "goalsFor": 18,
+                    "goalsAgainst": 8,
+                    "goalDifference": 10,
+                    "points": 24,
+                    "form": "WLWLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Moreira",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795879800,
+                            "sourceMatchId": "5887686"
+                        },
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794151800,
+                            "sourceMatchId": "5887678"
+                        },
+                        {
+                            "opponent": "Funchal Marítimo",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793556000,
+                            "sourceMatchId": "5887668"
+                        },
+                        {
+                            "opponent": "Lisbon Red",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793040300,
+                            "sourceMatchId": "5887660"
+                        },
+                        {
+                            "opponent": "Lisbon District",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1791660600,
+                            "sourceMatchId": "5887648"
+                        }
+                    ]
+                },
+                {
+                    "rank": 5,
+                    "teamName": "Barcelos",
+                    "played": 12,
+                    "won": 6,
+                    "drawn": 3,
+                    "lost": 3,
+                    "goalsFor": 14,
+                    "goalsAgainst": 9,
+                    "goalDifference": 5,
+                    "points": 21,
+                    "form": "WWDLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Estoril",
+                            "homeAway": "home",
+                            "score": "4-1",
+                            "goalsFor": 4,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795975200,
+                            "sourceMatchId": "5887684"
+                        },
+                        {
+                            "opponent": "Ponta Delgada",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794151800,
+                            "sourceMatchId": "5887678"
+                        },
+                        {
+                            "opponent": "Guimaraes",
+                            "homeAway": "home",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1793650500,
+                            "sourceMatchId": "5887667"
+                        },
+                        {
+                            "opponent": "Porto",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1792870200,
+                            "sourceMatchId": "5887657"
+                        },
+                        {
+                            "opponent": "Braga",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1792437300,
+                            "sourceMatchId": "5887594"
+                        }
+                    ]
+                },
+                {
+                    "rank": 6,
+                    "teamName": "Arouca",
+                    "played": 12,
+                    "won": 6,
+                    "drawn": 3,
+                    "lost": 3,
+                    "goalsFor": 13,
+                    "goalsAgainst": 8,
+                    "goalDifference": 5,
+                    "points": 21,
+                    "form": "DLWWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Vila do Conde",
+                            "homeAway": "home",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1795879800,
+                            "sourceMatchId": "5887682"
+                        },
+                        {
+                            "opponent": "Famalicao",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793997900,
+                            "sourceMatchId": "5887675"
+                        },
+                        {
+                            "opponent": "Nacional",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793547000,
+                            "sourceMatchId": "5887664"
+                        },
+                        {
+                            "opponent": "Alverca",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792861200,
+                            "sourceMatchId": "5887654"
+                        },
+                        {
+                            "opponent": "Amadora",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1791747000,
+                            "sourceMatchId": "5887646"
+                        }
+                    ]
+                },
+                {
+                    "rank": 7,
+                    "teamName": "Viseu",
+                    "played": 12,
+                    "won": 6,
+                    "drawn": 2,
+                    "lost": 4,
+                    "goalsFor": 16,
+                    "goalsAgainst": 15,
+                    "goalDifference": 1,
+                    "points": 20,
+                    "form": "LLWWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Alverca",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795888800,
+                            "sourceMatchId": "5887681"
+                        },
+                        {
+                            "opponent": "Nacional",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1794151800,
+                            "sourceMatchId": "5887676"
+                        },
+                        {
+                            "opponent": "Vila do Conde",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793556000,
+                            "sourceMatchId": "5887663"
+                        },
+                        {
+                            "opponent": "Lisbon City",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1792960200,
+                            "sourceMatchId": "5887661"
+                        },
+                        {
+                            "opponent": "Estoril",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1791660600,
+                            "sourceMatchId": "5887645"
+                        }
+                    ]
+                },
+                {
+                    "rank": 8,
+                    "teamName": "Braga",
+                    "played": 11,
+                    "won": 5,
+                    "drawn": 2,
+                    "lost": 4,
+                    "goalsFor": 13,
+                    "goalsAgainst": 11,
+                    "goalDifference": 2,
+                    "points": 17,
+                    "form": "WWLLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Vila do Conde",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794169800,
+                            "sourceMatchId": "5887677"
+                        },
+                        {
+                            "opponent": "Famalicao",
+                            "homeAway": "home",
+                            "score": "3-0",
+                            "goalsFor": 3,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793565000,
+                            "sourceMatchId": "5887665"
+                        },
+                        {
+                            "opponent": "Nacional",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1792951200,
+                            "sourceMatchId": "5887658"
+                        },
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1792437300,
+                            "sourceMatchId": "5887594"
+                        },
+                        {
+                            "opponent": "Lisbon City",
+                            "homeAway": "home",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1791573300,
+                            "sourceMatchId": "5887647"
+                        }
+                    ]
+                },
+                {
+                    "rank": 9,
+                    "teamName": "Alverca",
+                    "played": 12,
+                    "won": 4,
+                    "drawn": 3,
+                    "lost": 5,
+                    "goalsFor": 16,
+                    "goalsAgainst": 16,
+                    "goalDifference": 0,
+                    "points": 15,
+                    "form": "WDLLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Viseu",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795888800,
+                            "sourceMatchId": "5887681"
+                        },
+                        {
+                            "opponent": "Lisbon District",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1794074400,
+                            "sourceMatchId": "5887672"
+                        },
+                        {
+                            "opponent": "Lisbon Red",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793650500,
+                            "sourceMatchId": "5887671"
+                        },
+                        {
+                            "opponent": "Arouca",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1792861200,
+                            "sourceMatchId": "5887654"
+                        },
+                        {
+                            "opponent": "Famalicao",
+                            "homeAway": "away",
+                            "score": "4-1",
+                            "goalsFor": 4,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1791832500,
+                            "sourceMatchId": "5887649"
+                        }
+                    ]
+                },
+                {
+                    "rank": 10,
+                    "teamName": "Moreira",
+                    "played": 12,
+                    "won": 4,
+                    "drawn": 2,
+                    "lost": 6,
+                    "goalsFor": 13,
+                    "goalsAgainst": 20,
+                    "goalDifference": -7,
+                    "points": 14,
+                    "form": "LLWWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Ponta Delgada",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795879800,
+                            "sourceMatchId": "5887686"
+                        },
+                        {
+                            "opponent": "Lisbon City",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1794083400,
+                            "sourceMatchId": "5887679"
+                        },
+                        {
+                            "opponent": "Amadora",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793460600,
+                            "sourceMatchId": "5887669"
+                        },
+                        {
+                            "opponent": "Estoril",
+                            "homeAway": "away",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1792942200,
+                            "sourceMatchId": "5887656"
+                        },
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1791567900,
+                            "sourceMatchId": "5887651"
+                        }
+                    ]
+                },
+                {
+                    "rank": 11,
+                    "teamName": "Famalicao",
+                    "played": 11,
+                    "won": 3,
+                    "drawn": 4,
+                    "lost": 4,
+                    "goalsFor": 15,
+                    "goalsAgainst": 14,
+                    "goalDifference": 1,
+                    "points": 13,
+                    "form": "WLWLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Arouca",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793997900,
+                            "sourceMatchId": "5887675"
+                        },
+                        {
+                            "opponent": "Braga",
+                            "homeAway": "away",
+                            "score": "0-3",
+                            "goalsFor": 0,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1793565000,
+                            "sourceMatchId": "5887665"
+                        },
+                        {
+                            "opponent": "Vila do Conde",
+                            "homeAway": "away",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792951200,
+                            "sourceMatchId": "5887659"
+                        },
+                        {
+                            "opponent": "Alverca",
+                            "homeAway": "home",
+                            "score": "1-4",
+                            "goalsFor": 1,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1791832500,
+                            "sourceMatchId": "5887649"
+                        },
+                        {
+                            "opponent": "Nacional",
+                            "homeAway": "away",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1789828200,
+                            "sourceMatchId": "5887640"
+                        }
+                    ]
+                },
+                {
+                    "rank": 12,
+                    "teamName": "Nacional",
+                    "played": 12,
+                    "won": 4,
+                    "drawn": 1,
+                    "lost": 7,
+                    "goalsFor": 13,
+                    "goalsAgainst": 20,
+                    "goalDifference": -7,
+                    "points": 13,
+                    "form": "WWLWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Funchal Marítimo",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795810500,
+                            "sourceMatchId": "5887685"
+                        },
+                        {
+                            "opponent": "Viseu",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794151800,
+                            "sourceMatchId": "5887676"
+                        },
+                        {
+                            "opponent": "Arouca",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793547000,
+                            "sourceMatchId": "5887664"
+                        },
+                        {
+                            "opponent": "Braga",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792951200,
+                            "sourceMatchId": "5887658"
+                        },
+                        {
+                            "opponent": "Vila do Conde",
+                            "homeAway": "away",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1791729000,
+                            "sourceMatchId": "5887652"
+                        }
+                    ]
+                },
+                {
+                    "rank": 13,
+                    "teamName": "Amadora",
+                    "played": 12,
+                    "won": 2,
+                    "drawn": 5,
+                    "lost": 5,
+                    "goalsFor": 18,
+                    "goalsAgainst": 23,
+                    "goalDifference": -5,
+                    "points": 11,
+                    "form": "DLLLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Guimaraes",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795897800,
+                            "sourceMatchId": "5887689"
+                        },
+                        {
+                            "opponent": "Lisbon Red",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1794169800,
+                            "sourceMatchId": "5887673"
+                        },
+                        {
+                            "opponent": "Moreira",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793460600,
+                            "sourceMatchId": "5887669"
+                        },
+                        {
+                            "opponent": "Lisbon District",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1792852200,
+                            "sourceMatchId": "5887655"
+                        },
+                        {
+                            "opponent": "Arouca",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1791747000,
+                            "sourceMatchId": "5887646"
+                        }
+                    ]
+                },
+                {
+                    "rank": 14,
+                    "teamName": "Guimaraes",
+                    "played": 12,
+                    "won": 2,
+                    "drawn": 4,
+                    "lost": 6,
+                    "goalsFor": 12,
+                    "goalsAgainst": 13,
+                    "goalDifference": -1,
+                    "points": 10,
+                    "form": "DLDWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Amadora",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795897800,
+                            "sourceMatchId": "5887689"
+                        },
+                        {
+                            "opponent": "Porto",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794160800,
+                            "sourceMatchId": "5887680"
+                        },
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1793650500,
+                            "sourceMatchId": "5887667"
+                        },
+                        {
+                            "opponent": "Funchal Marítimo",
+                            "homeAway": "home",
+                            "score": "5-0",
+                            "goalsFor": 5,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792784700,
+                            "sourceMatchId": "5887662"
+                        },
+                        {
+                            "opponent": "Lisbon Red",
+                            "homeAway": "away",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1791738000,
+                            "sourceMatchId": "5887653"
+                        }
+                    ]
+                },
+                {
+                    "rank": 15,
+                    "teamName": "Funchal Marítimo",
+                    "played": 11,
+                    "won": 2,
+                    "drawn": 2,
+                    "lost": 7,
+                    "goalsFor": 10,
+                    "goalsAgainst": 23,
+                    "goalDifference": -13,
+                    "points": 8,
+                    "form": "LLLLD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Nacional",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795810500,
+                            "sourceMatchId": "5887685"
+                        },
+                        {
+                            "opponent": "Ponta Delgada",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793556000,
+                            "sourceMatchId": "5887668"
+                        },
+                        {
+                            "opponent": "Guimaraes",
+                            "homeAway": "away",
+                            "score": "0-5",
+                            "goalsFor": 0,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1792784700,
+                            "sourceMatchId": "5887662"
+                        },
+                        {
+                            "opponent": "Porto",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1791651600,
+                            "sourceMatchId": "5887650"
+                        },
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1789828200,
+                            "sourceMatchId": "5887639"
+                        }
+                    ]
+                },
+                {
+                    "rank": 16,
+                    "teamName": "Lisbon District",
+                    "played": 11,
+                    "won": 2,
+                    "drawn": 2,
+                    "lost": 7,
+                    "goalsFor": 6,
+                    "goalsAgainst": 20,
+                    "goalDifference": -14,
+                    "points": 8,
+                    "form": "DLWLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Alverca",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1794074400,
+                            "sourceMatchId": "5887672"
+                        },
+                        {
+                            "opponent": "Lisbon City",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793391300,
+                            "sourceMatchId": "5887666"
+                        },
+                        {
+                            "opponent": "Amadora",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792852200,
+                            "sourceMatchId": "5887655"
+                        },
+                        {
+                            "opponent": "Ponta Delgada",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1791660600,
+                            "sourceMatchId": "5887648"
+                        },
+                        {
+                            "opponent": "Estoril",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1789923600,
+                            "sourceMatchId": "5887638"
+                        }
+                    ]
+                },
+                {
+                    "rank": 17,
+                    "teamName": "Vila do Conde",
+                    "played": 12,
+                    "won": 2,
+                    "drawn": 2,
+                    "lost": 8,
+                    "goalsFor": 9,
+                    "goalsAgainst": 24,
+                    "goalDifference": -15,
+                    "points": 8,
+                    "form": "DLLLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Arouca",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1795879800,
+                            "sourceMatchId": "5887682"
+                        },
+                        {
+                            "opponent": "Braga",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1794169800,
+                            "sourceMatchId": "5887677"
+                        },
+                        {
+                            "opponent": "Viseu",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793556000,
+                            "sourceMatchId": "5887663"
+                        },
+                        {
+                            "opponent": "Famalicao",
+                            "homeAway": "home",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1792951200,
+                            "sourceMatchId": "5887659"
+                        },
+                        {
+                            "opponent": "Nacional",
+                            "homeAway": "home",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1791729000,
+                            "sourceMatchId": "5887652"
+                        }
+                    ]
+                },
+                {
+                    "rank": 18,
+                    "teamName": "Estoril",
+                    "played": 11,
+                    "won": 0,
+                    "drawn": 2,
+                    "lost": 9,
+                    "goalsFor": 6,
+                    "goalsAgainst": 23,
+                    "goalDifference": -17,
+                    "points": 2,
+                    "form": "LLLLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Barcelos",
+                            "homeAway": "away",
+                            "score": "1-4",
+                            "goalsFor": 1,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795975200,
+                            "sourceMatchId": "5887684"
+                        },
+                        {
+                            "opponent": "Porto",
+                            "homeAway": "away",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1793478600,
+                            "sourceMatchId": "5887670"
+                        },
+                        {
+                            "opponent": "Moreira",
+                            "homeAway": "home",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792942200,
+                            "sourceMatchId": "5887656"
+                        },
+                        {
+                            "opponent": "Viseu",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1791660600,
+                            "sourceMatchId": "5887645"
+                        },
+                        {
+                            "opponent": "Lisbon District",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1789923600,
+                            "sourceMatchId": "5887638"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "leagueName": "Germany 🇩🇪",
+            "standings": [
+                {
+                    "rank": 1,
+                    "teamName": "Dortmund",
+                    "played": 11,
+                    "won": 7,
+                    "drawn": 3,
+                    "lost": 1,
+                    "goalsFor": 18,
+                    "goalsAgainst": 9,
+                    "goalDifference": 9,
+                    "points": 24,
+                    "form": "LWWDW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Leverkusen",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795977000,
+                            "sourceMatchId": "5881233"
+                        },
+                        {
+                            "opponent": "Gladbach",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881227"
+                        },
+                        {
+                            "opponent": "Elversberg",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881215"
+                        },
+                        {
+                            "opponent": "Munich",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1793467800,
+                            "sourceMatchId": "5881208"
+                        },
+                        {
+                            "opponent": "Frankfurt",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792859400,
+                            "sourceMatchId": "5881198"
+                        }
+                    ]
+                },
+                {
+                    "rank": 2,
+                    "teamName": "Munich",
+                    "played": 11,
+                    "won": 6,
+                    "drawn": 5,
+                    "lost": 0,
+                    "goalsFor": 30,
+                    "goalsAgainst": 10,
+                    "goalDifference": 20,
+                    "points": 23,
+                    "form": "DDWDW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Hamburg",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881236"
+                        },
+                        {
+                            "opponent": "Cologne",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795203000,
+                            "sourceMatchId": "5881226"
+                        },
+                        {
+                            "opponent": "Mainz",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881220"
+                        },
+                        {
+                            "opponent": "Dortmund",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1793467800,
+                            "sourceMatchId": "5881208"
+                        },
+                        {
+                            "opponent": "Freiburg",
+                            "homeAway": "away",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1792945800,
+                            "sourceMatchId": "5881200"
+                        }
+                    ]
+                },
+                {
+                    "rank": 3,
+                    "teamName": "Freiburg",
+                    "played": 11,
+                    "won": 7,
+                    "drawn": 2,
+                    "lost": 2,
+                    "goalsFor": 23,
+                    "goalsAgainst": 12,
+                    "goalDifference": 11,
+                    "points": 23,
+                    "form": "DWWWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Leipzig",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1795962600,
+                            "sourceMatchId": "5881235"
+                        },
+                        {
+                            "opponent": "Elversberg",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881229"
+                        },
+                        {
+                            "opponent": "Berlin",
+                            "homeAway": "home",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794155400,
+                            "sourceMatchId": "5881217"
+                        },
+                        {
+                            "opponent": "Augsburg",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881206"
+                        },
+                        {
+                            "opponent": "Munich",
+                            "homeAway": "home",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792945800,
+                            "sourceMatchId": "5881200"
+                        }
+                    ]
+                },
+                {
+                    "rank": 4,
+                    "teamName": "Leipzig",
+                    "played": 11,
+                    "won": 7,
+                    "drawn": 1,
+                    "lost": 3,
+                    "goalsFor": 34,
+                    "goalsAgainst": 16,
+                    "goalDifference": 18,
+                    "points": 22,
+                    "form": "DWWWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Freiburg",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1795962600,
+                            "sourceMatchId": "5881235"
+                        },
+                        {
+                            "opponent": "Berlin",
+                            "homeAway": "away",
+                            "score": "5-1",
+                            "goalsFor": 5,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881231"
+                        },
+                        {
+                            "opponent": "Augsburg",
+                            "homeAway": "home",
+                            "score": "5-2",
+                            "goalsFor": 5,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881222"
+                        },
+                        {
+                            "opponent": "Gelsenkirchen",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881212"
+                        },
+                        {
+                            "opponent": "Elversberg",
+                            "homeAway": "home",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881204"
+                        }
+                    ]
+                },
+                {
+                    "rank": 5,
+                    "teamName": "Leverkusen",
+                    "played": 11,
+                    "won": 7,
+                    "drawn": 1,
+                    "lost": 3,
+                    "goalsFor": 26,
+                    "goalsAgainst": 18,
+                    "goalDifference": 8,
+                    "points": 22,
+                    "form": "WWWLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Dortmund",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795977000,
+                            "sourceMatchId": "5881233"
+                        },
+                        {
+                            "opponent": "Paderborn",
+                            "homeAway": "home",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881225"
+                        },
+                        {
+                            "opponent": "Cologne",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794148200,
+                            "sourceMatchId": "5881216"
+                        },
+                        {
+                            "opponent": "Stuttgart",
+                            "homeAway": "home",
+                            "score": "2-4",
+                            "goalsFor": 2,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881207"
+                        },
+                        {
+                            "opponent": "Hoffenheim",
+                            "homeAway": "away",
+                            "score": "0-3",
+                            "goalsFor": 0,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792938600,
+                            "sourceMatchId": "5881201"
+                        }
+                    ]
+                },
+                {
+                    "rank": 6,
+                    "teamName": "Bremen",
+                    "played": 11,
+                    "won": 5,
+                    "drawn": 4,
+                    "lost": 2,
+                    "goalsFor": 24,
+                    "goalsAgainst": 18,
+                    "goalDifference": 6,
+                    "points": 19,
+                    "form": "DWLWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Gladbach",
+                            "homeAway": "home",
+                            "score": "3-3",
+                            "goalsFor": 3,
+                            "goalsAgainst": 3,
+                            "result": "D",
+                            "timestamp": 1795807800,
+                            "sourceMatchId": "5881241"
+                        },
+                        {
+                            "opponent": "Hamburg",
+                            "homeAway": "home",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795365000,
+                            "sourceMatchId": "5881232"
+                        },
+                        {
+                            "opponent": "Stuttgart",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1794072600,
+                            "sourceMatchId": "5881223"
+                        },
+                        {
+                            "opponent": "Hoffenheim",
+                            "homeAway": "home",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881214"
+                        },
+                        {
+                            "opponent": "Mainz",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881202"
+                        }
+                    ]
+                },
+                {
+                    "rank": 7,
+                    "teamName": "Frankfurt",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 4,
+                    "lost": 3,
+                    "goalsFor": 18,
+                    "goalsAgainst": 22,
+                    "goalDifference": -4,
+                    "points": 16,
+                    "form": "DWDWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Stuttgart",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1795887000,
+                            "sourceMatchId": "5881240"
+                        },
+                        {
+                            "opponent": "Hoffenheim",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881228"
+                        },
+                        {
+                            "opponent": "Paderborn",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881221"
+                        },
+                        {
+                            "opponent": "Hamburg",
+                            "homeAway": "home",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793550600,
+                            "sourceMatchId": "5881210"
+                        },
+                        {
+                            "opponent": "Dortmund",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1792859400,
+                            "sourceMatchId": "5881198"
+                        }
+                    ]
+                },
+                {
+                    "rank": 8,
+                    "teamName": "Augsburg",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 3,
+                    "lost": 4,
+                    "goalsFor": 27,
+                    "goalsAgainst": 21,
+                    "goalDifference": 6,
+                    "points": 15,
+                    "form": "WWLLD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Hoffenheim",
+                            "homeAway": "away",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795969800,
+                            "sourceMatchId": "5881237"
+                        },
+                        {
+                            "opponent": "Mainz",
+                            "homeAway": "home",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795357800,
+                            "sourceMatchId": "5881224"
+                        },
+                        {
+                            "opponent": "Leipzig",
+                            "homeAway": "away",
+                            "score": "2-5",
+                            "goalsFor": 2,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881222"
+                        },
+                        {
+                            "opponent": "Freiburg",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881206"
+                        },
+                        {
+                            "opponent": "Berlin",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881197"
+                        }
+                    ]
+                },
+                {
+                    "rank": 9,
+                    "teamName": "Stuttgart",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 2,
+                    "lost": 5,
+                    "goalsFor": 17,
+                    "goalsAgainst": 17,
+                    "goalDifference": 0,
+                    "points": 14,
+                    "form": "DDWWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Frankfurt",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1795887000,
+                            "sourceMatchId": "5881240"
+                        },
+                        {
+                            "opponent": "Gelsenkirchen",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1795282200,
+                            "sourceMatchId": "5881230"
+                        },
+                        {
+                            "opponent": "Bremen",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794072600,
+                            "sourceMatchId": "5881223"
+                        },
+                        {
+                            "opponent": "Leverkusen",
+                            "homeAway": "away",
+                            "score": "4-2",
+                            "goalsFor": 4,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881207"
+                        },
+                        {
+                            "opponent": "Gladbach",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792780200,
+                            "sourceMatchId": "5881205"
+                        }
+                    ]
+                },
+                {
+                    "rank": 10,
+                    "teamName": "Cologne",
+                    "played": 11,
+                    "won": 3,
+                    "drawn": 4,
+                    "lost": 4,
+                    "goalsFor": 16,
+                    "goalsAgainst": 15,
+                    "goalDifference": 1,
+                    "points": 13,
+                    "form": "WDLDD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Elversberg",
+                            "homeAway": "home",
+                            "score": "5-0",
+                            "goalsFor": 5,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881234"
+                        },
+                        {
+                            "opponent": "Munich",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795203000,
+                            "sourceMatchId": "5881226"
+                        },
+                        {
+                            "opponent": "Leverkusen",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794148200,
+                            "sourceMatchId": "5881216"
+                        },
+                        {
+                            "opponent": "Berlin",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1793543400,
+                            "sourceMatchId": "5881213"
+                        },
+                        {
+                            "opponent": "Gelsenkirchen",
+                            "homeAway": "home",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881199"
+                        }
+                    ]
+                },
+                {
+                    "rank": 11,
+                    "teamName": "Paderborn",
+                    "played": 11,
+                    "won": 3,
+                    "drawn": 4,
+                    "lost": 4,
+                    "goalsFor": 16,
+                    "goalsAgainst": 16,
+                    "goalDifference": 0,
+                    "points": 13,
+                    "form": "WLDDW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Gelsenkirchen",
+                            "homeAway": "home",
+                            "score": "8-1",
+                            "goalsFor": 8,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881239"
+                        },
+                        {
+                            "opponent": "Leverkusen",
+                            "homeAway": "away",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881225"
+                        },
+                        {
+                            "opponent": "Frankfurt",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881221"
+                        },
+                        {
+                            "opponent": "Gladbach",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881209"
+                        },
+                        {
+                            "opponent": "Hamburg",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881203"
+                        }
+                    ]
+                },
+                {
+                    "rank": 12,
+                    "teamName": "Mainz",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 1,
+                    "lost": 6,
+                    "goalsFor": 21,
+                    "goalsAgainst": 23,
+                    "goalDifference": -2,
+                    "points": 13,
+                    "form": "WLLLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Berlin",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881238"
+                        },
+                        {
+                            "opponent": "Augsburg",
+                            "homeAway": "away",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795357800,
+                            "sourceMatchId": "5881224"
+                        },
+                        {
+                            "opponent": "Munich",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881220"
+                        },
+                        {
+                            "opponent": "Elversberg",
+                            "homeAway": "away",
+                            "score": "1-4",
+                            "goalsFor": 1,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1793388600,
+                            "sourceMatchId": "5881211"
+                        },
+                        {
+                            "opponent": "Bremen",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881202"
+                        }
+                    ]
+                },
+                {
+                    "rank": 13,
+                    "teamName": "Elversberg",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 1,
+                    "lost": 6,
+                    "goalsFor": 17,
+                    "goalsAgainst": 24,
+                    "goalDifference": -7,
+                    "points": 13,
+                    "form": "LLLWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Cologne",
+                            "homeAway": "away",
+                            "score": "0-5",
+                            "goalsFor": 0,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881234"
+                        },
+                        {
+                            "opponent": "Freiburg",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881229"
+                        },
+                        {
+                            "opponent": "Dortmund",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794061800,
+                            "sourceMatchId": "5881215"
+                        },
+                        {
+                            "opponent": "Mainz",
+                            "homeAway": "home",
+                            "score": "4-1",
+                            "goalsFor": 4,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793388600,
+                            "sourceMatchId": "5881211"
+                        },
+                        {
+                            "opponent": "Leipzig",
+                            "homeAway": "away",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881204"
+                        }
+                    ]
+                },
+                {
+                    "rank": 14,
+                    "teamName": "Hamburg",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 1,
+                    "lost": 6,
+                    "goalsFor": 10,
+                    "goalsAgainst": 24,
+                    "goalDifference": -14,
+                    "points": 13,
+                    "form": "DLWLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Munich",
+                            "homeAway": "home",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881236"
+                        },
+                        {
+                            "opponent": "Bremen",
+                            "homeAway": "away",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795365000,
+                            "sourceMatchId": "5881232"
+                        },
+                        {
+                            "opponent": "Gladbach",
+                            "homeAway": "home",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1793993400,
+                            "sourceMatchId": "5881218"
+                        },
+                        {
+                            "opponent": "Frankfurt",
+                            "homeAway": "away",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1793550600,
+                            "sourceMatchId": "5881210"
+                        },
+                        {
+                            "opponent": "Paderborn",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881203"
+                        }
+                    ]
+                },
+                {
+                    "rank": 15,
+                    "teamName": "Hoffenheim",
+                    "played": 11,
+                    "won": 4,
+                    "drawn": 0,
+                    "lost": 7,
+                    "goalsFor": 16,
+                    "goalsAgainst": 22,
+                    "goalDifference": -6,
+                    "points": 12,
+                    "form": "LLWLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Augsburg",
+                            "homeAway": "home",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795969800,
+                            "sourceMatchId": "5881237"
+                        },
+                        {
+                            "opponent": "Frankfurt",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881228"
+                        },
+                        {
+                            "opponent": "Gelsenkirchen",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794162600,
+                            "sourceMatchId": "5881219"
+                        },
+                        {
+                            "opponent": "Bremen",
+                            "homeAway": "away",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881214"
+                        },
+                        {
+                            "opponent": "Leverkusen",
+                            "homeAway": "home",
+                            "score": "3-0",
+                            "goalsFor": 3,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792938600,
+                            "sourceMatchId": "5881201"
+                        }
+                    ]
+                },
+                {
+                    "rank": 16,
+                    "teamName": "Gelsenkirchen",
+                    "played": 11,
+                    "won": 1,
+                    "drawn": 4,
+                    "lost": 6,
+                    "goalsFor": 6,
+                    "goalsAgainst": 19,
+                    "goalDifference": -13,
+                    "points": 7,
+                    "form": "LDLLD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Paderborn",
+                            "homeAway": "away",
+                            "score": "1-8",
+                            "goalsFor": 1,
+                            "goalsAgainst": 8,
+                            "result": "L",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881239"
+                        },
+                        {
+                            "opponent": "Stuttgart",
+                            "homeAway": "home",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1795282200,
+                            "sourceMatchId": "5881230"
+                        },
+                        {
+                            "opponent": "Hoffenheim",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794162600,
+                            "sourceMatchId": "5881219"
+                        },
+                        {
+                            "opponent": "Leipzig",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881212"
+                        },
+                        {
+                            "opponent": "Cologne",
+                            "homeAway": "away",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881199"
+                        }
+                    ]
+                },
+                {
+                    "rank": 17,
+                    "teamName": "Berlin",
+                    "played": 11,
+                    "won": 1,
+                    "drawn": 4,
+                    "lost": 6,
+                    "goalsFor": 9,
+                    "goalsAgainst": 28,
+                    "goalDifference": -19,
+                    "points": 7,
+                    "form": "LLLDD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Mainz",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795876200,
+                            "sourceMatchId": "5881238"
+                        },
+                        {
+                            "opponent": "Leipzig",
+                            "homeAway": "home",
+                            "score": "1-5",
+                            "goalsFor": 1,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881231"
+                        },
+                        {
+                            "opponent": "Freiburg",
+                            "homeAway": "away",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1794155400,
+                            "sourceMatchId": "5881217"
+                        },
+                        {
+                            "opponent": "Cologne",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1793543400,
+                            "sourceMatchId": "5881213"
+                        },
+                        {
+                            "opponent": "Augsburg",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1792848600,
+                            "sourceMatchId": "5881197"
+                        }
+                    ]
+                },
+                {
+                    "rank": 18,
+                    "teamName": "Gladbach",
+                    "played": 11,
+                    "won": 1,
+                    "drawn": 2,
+                    "lost": 8,
+                    "goalsFor": 15,
+                    "goalsAgainst": 29,
+                    "goalDifference": -14,
+                    "points": 5,
+                    "form": "DLLDW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Bremen",
+                            "homeAway": "away",
+                            "score": "3-3",
+                            "goalsFor": 3,
+                            "goalsAgainst": 3,
+                            "result": "D",
+                            "timestamp": 1795807800,
+                            "sourceMatchId": "5881241"
+                        },
+                        {
+                            "opponent": "Dortmund",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795271400,
+                            "sourceMatchId": "5881227"
+                        },
+                        {
+                            "opponent": "Hamburg",
+                            "homeAway": "away",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1793993400,
+                            "sourceMatchId": "5881218"
+                        },
+                        {
+                            "opponent": "Paderborn",
+                            "homeAway": "home",
+                            "score": "0-0",
+                            "goalsFor": 0,
+                            "goalsAgainst": 0,
+                            "result": "D",
+                            "timestamp": 1793457000,
+                            "sourceMatchId": "5881209"
+                        },
+                        {
+                            "opponent": "Stuttgart",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1792780200,
+                            "sourceMatchId": "5881205"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "leagueName": "Netherland 🇳🇱",
+            "standings": [
+                {
+                    "rank": 1,
+                    "teamName": "Eindhoven",
+                    "played": 14,
+                    "won": 10,
+                    "drawn": 2,
+                    "lost": 2,
+                    "goalsFor": 48,
+                    "goalsAgainst": 16,
+                    "goalDifference": 32,
+                    "points": 32,
+                    "form": "WWWWD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Deventer",
+                            "homeAway": "home",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795887900,
+                            "sourceMatchId": "5781820"
+                        },
+                        {
+                            "opponent": "Nijmegen",
+                            "homeAway": "away",
+                            "score": "4-1",
+                            "goalsFor": 4,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795275000,
+                            "sourceMatchId": "5781805"
+                        },
+                        {
+                            "opponent": "Leeuwarden",
+                            "homeAway": "away",
+                            "score": "5-2",
+                            "goalsFor": 5,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1794152700,
+                            "sourceMatchId": "5781796"
+                        },
+                        {
+                            "opponent": "Tilburg",
+                            "homeAway": "home",
+                            "score": "7-0",
+                            "goalsFor": 7,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793468700,
+                            "sourceMatchId": "5781793"
+                        },
+                        {
+                            "opponent": "Rotterdam",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1792935000,
+                            "sourceMatchId": "5781783"
+                        }
+                    ]
+                },
+                {
+                    "rank": 2,
+                    "teamName": "Enschede",
+                    "played": 14,
+                    "won": 9,
+                    "drawn": 3,
+                    "lost": 2,
+                    "goalsFor": 33,
+                    "goalsAgainst": 13,
+                    "goalDifference": 20,
+                    "points": 30,
+                    "form": "WWDWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Nijmegen",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795978800,
+                            "sourceMatchId": "5781818"
+                        },
+                        {
+                            "opponent": "Tilburg",
+                            "homeAway": "home",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795346100,
+                            "sourceMatchId": "5781812"
+                        },
+                        {
+                            "opponent": "Amsterdam",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1794144600,
+                            "sourceMatchId": "5781803"
+                        },
+                        {
+                            "opponent": "Rotterdam District",
+                            "homeAway": "away",
+                            "score": "9-0",
+                            "goalsFor": 9,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793539800,
+                            "sourceMatchId": "5781794"
+                        },
+                        {
+                            "opponent": "Alkmaar",
+                            "homeAway": "away",
+                            "score": "2-0",
+                            "goalsFor": 2,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792954800,
+                            "sourceMatchId": "5781782"
+                        }
+                    ]
+                },
+                {
+                    "rank": 3,
+                    "teamName": "Amsterdam",
+                    "played": 14,
+                    "won": 8,
+                    "drawn": 5,
+                    "lost": 1,
+                    "goalsFor": 36,
+                    "goalsAgainst": 16,
+                    "goalDifference": 20,
+                    "points": 29,
+                    "form": "DWDWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Rotterdam",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795959000,
+                            "sourceMatchId": "5781817"
+                        },
+                        {
+                            "opponent": "Den Haag",
+                            "homeAway": "home",
+                            "score": "3-0",
+                            "goalsFor": 3,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795354200,
+                            "sourceMatchId": "5781804"
+                        },
+                        {
+                            "opponent": "Enschede",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1794144600,
+                            "sourceMatchId": "5781803"
+                        },
+                        {
+                            "opponent": "Alkmaar",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793476800,
+                            "sourceMatchId": "5781786"
+                        },
+                        {
+                            "opponent": "Rotterdam City",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1792943100,
+                            "sourceMatchId": "5781778"
+                        }
+                    ]
+                },
+                {
+                    "rank": 4,
+                    "teamName": "Alkmaar",
+                    "played": 14,
+                    "won": 8,
+                    "drawn": 3,
+                    "lost": 3,
+                    "goalsFor": 30,
+                    "goalsAgainst": 18,
+                    "goalDifference": 12,
+                    "points": 27,
+                    "form": "DWWLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Zwolle",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795967100,
+                            "sourceMatchId": "5781813"
+                        },
+                        {
+                            "opponent": "Rotterdam City",
+                            "homeAway": "away",
+                            "score": "5-1",
+                            "goalsFor": 5,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795354200,
+                            "sourceMatchId": "5781810"
+                        },
+                        {
+                            "opponent": "Groningen",
+                            "homeAway": "home",
+                            "score": "4-3",
+                            "goalsFor": 4,
+                            "goalsAgainst": 3,
+                            "result": "W",
+                            "timestamp": 1794152700,
+                            "sourceMatchId": "5781798"
+                        },
+                        {
+                            "opponent": "Amsterdam",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793476800,
+                            "sourceMatchId": "5781786"
+                        },
+                        {
+                            "opponent": "Enschede",
+                            "homeAway": "home",
+                            "score": "0-2",
+                            "goalsFor": 0,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1792954800,
+                            "sourceMatchId": "5781782"
+                        }
+                    ]
+                },
+                {
+                    "rank": 5,
+                    "teamName": "Heerenveen",
+                    "played": 14,
+                    "won": 8,
+                    "drawn": 3,
+                    "lost": 3,
+                    "goalsFor": 29,
+                    "goalsAgainst": 18,
+                    "goalDifference": 11,
+                    "points": 27,
+                    "form": "WWWWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Sittard",
+                            "homeAway": "away",
+                            "score": "2-1",
+                            "goalsFor": 2,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795959000,
+                            "sourceMatchId": "5781814"
+                        },
+                        {
+                            "opponent": "Groningen",
+                            "homeAway": "away",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795291200,
+                            "sourceMatchId": "5781808"
+                        },
+                        {
+                            "opponent": "Rotterdam",
+                            "homeAway": "home",
+                            "score": "5-3",
+                            "goalsFor": 5,
+                            "goalsAgainst": 3,
+                            "result": "W",
+                            "timestamp": 1794136500,
+                            "sourceMatchId": "5781797"
+                        },
+                        {
+                            "opponent": "Nijmegen",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793468700,
+                            "sourceMatchId": "5781791"
+                        },
+                        {
+                            "opponent": "Den Haag",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1792868400,
+                            "sourceMatchId": "5781779"
+                        }
+                    ]
+                },
+                {
+                    "rank": 6,
+                    "teamName": "Rotterdam",
+                    "played": 14,
+                    "won": 7,
+                    "drawn": 5,
+                    "lost": 2,
+                    "goalsFor": 39,
+                    "goalsAgainst": 21,
+                    "goalDifference": 18,
+                    "points": 26,
+                    "form": "DLLDD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Amsterdam",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795959000,
+                            "sourceMatchId": "5781817"
+                        },
+                        {
+                            "opponent": "Rotterdam District",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795283100,
+                            "sourceMatchId": "5781806"
+                        },
+                        {
+                            "opponent": "Heerenveen",
+                            "homeAway": "away",
+                            "score": "3-5",
+                            "goalsFor": 3,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1794136500,
+                            "sourceMatchId": "5781797"
+                        },
+                        {
+                            "opponent": "Sittard",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1793460600,
+                            "sourceMatchId": "5781787"
+                        },
+                        {
+                            "opponent": "Eindhoven",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1792935000,
+                            "sourceMatchId": "5781783"
+                        }
+                    ]
+                },
+                {
+                    "rank": 7,
+                    "teamName": "Sittard",
+                    "played": 14,
+                    "won": 6,
+                    "drawn": 5,
+                    "lost": 3,
+                    "goalsFor": 22,
+                    "goalsAgainst": 22,
+                    "goalDifference": 0,
+                    "points": 23,
+                    "form": "LWDDW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Heerenveen",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795959000,
+                            "sourceMatchId": "5781814"
+                        },
+                        {
+                            "opponent": "Deventer",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795362300,
+                            "sourceMatchId": "5781809"
+                        },
+                        {
+                            "opponent": "Velsen",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1794065400,
+                            "sourceMatchId": "5781801"
+                        },
+                        {
+                            "opponent": "Rotterdam",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1793460600,
+                            "sourceMatchId": "5781787"
+                        },
+                        {
+                            "opponent": "Rotterdam District",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1792926900,
+                            "sourceMatchId": "5781780"
+                        }
+                    ]
+                },
+                {
+                    "rank": 8,
+                    "teamName": "Leeuwarden",
+                    "played": 14,
+                    "won": 5,
+                    "drawn": 4,
+                    "lost": 5,
+                    "goalsFor": 30,
+                    "goalsAgainst": 31,
+                    "goalDifference": -1,
+                    "points": 19,
+                    "form": "DWLWW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Rotterdam City",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1795896000,
+                            "sourceMatchId": "5781819"
+                        },
+                        {
+                            "opponent": "Utrecht",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1795283100,
+                            "sourceMatchId": "5781811"
+                        },
+                        {
+                            "opponent": "Eindhoven",
+                            "homeAway": "home",
+                            "score": "2-5",
+                            "goalsFor": 2,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1794152700,
+                            "sourceMatchId": "5781796"
+                        },
+                        {
+                            "opponent": "Deventer",
+                            "homeAway": "home",
+                            "score": "4-0",
+                            "goalsFor": 4,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793476800,
+                            "sourceMatchId": "5781788"
+                        },
+                        {
+                            "opponent": "Tilburg",
+                            "homeAway": "away",
+                            "score": "6-1",
+                            "goalsFor": 6,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1792860300,
+                            "sourceMatchId": "5781785"
+                        }
+                    ]
+                },
+                {
+                    "rank": 9,
+                    "teamName": "Deventer",
+                    "played": 14,
+                    "won": 4,
+                    "drawn": 5,
+                    "lost": 5,
+                    "goalsFor": 24,
+                    "goalsAgainst": 32,
+                    "goalDifference": -8,
+                    "points": 17,
+                    "form": "LLWLW",
+                    "lastMatches": [
+                        {
+                            "opponent": "Eindhoven",
+                            "homeAway": "away",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795887900,
+                            "sourceMatchId": "5781820"
+                        },
+                        {
+                            "opponent": "Sittard",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795362300,
+                            "sourceMatchId": "5781809"
+                        },
+                        {
+                            "opponent": "Rotterdam District",
+                            "homeAway": "away",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1794081600,
+                            "sourceMatchId": "5781800"
+                        },
+                        {
+                            "opponent": "Leeuwarden",
+                            "homeAway": "away",
+                            "score": "0-4",
+                            "goalsFor": 0,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1793476800,
+                            "sourceMatchId": "5781788"
+                        },
+                        {
+                            "opponent": "Velsen",
+                            "homeAway": "home",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1792778400,
+                            "sourceMatchId": "5781781"
+                        }
+                    ]
+                },
+                {
+                    "rank": 10,
+                    "teamName": "Rotterdam District",
+                    "played": 14,
+                    "won": 5,
+                    "drawn": 2,
+                    "lost": 7,
+                    "goalsFor": 20,
+                    "goalsAgainst": 31,
+                    "goalDifference": -11,
+                    "points": 17,
+                    "form": "WWLLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Velsen",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1795879800,
+                            "sourceMatchId": "5781816"
+                        },
+                        {
+                            "opponent": "Rotterdam",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1795283100,
+                            "sourceMatchId": "5781806"
+                        },
+                        {
+                            "opponent": "Deventer",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1794081600,
+                            "sourceMatchId": "5781800"
+                        },
+                        {
+                            "opponent": "Enschede",
+                            "homeAway": "home",
+                            "score": "0-9",
+                            "goalsFor": 0,
+                            "goalsAgainst": 9,
+                            "result": "L",
+                            "timestamp": 1793539800,
+                            "sourceMatchId": "5781794"
+                        },
+                        {
+                            "opponent": "Sittard",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1792926900,
+                            "sourceMatchId": "5781780"
+                        }
+                    ]
+                },
+                {
+                    "rank": 11,
+                    "teamName": "Groningen",
+                    "played": 14,
+                    "won": 4,
+                    "drawn": 4,
+                    "lost": 6,
+                    "goalsFor": 31,
+                    "goalsAgainst": 32,
+                    "goalDifference": -1,
+                    "points": 16,
+                    "form": "DLLLD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Tilburg",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795806000,
+                            "sourceMatchId": "5781815"
+                        },
+                        {
+                            "opponent": "Heerenveen",
+                            "homeAway": "home",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795291200,
+                            "sourceMatchId": "5781808"
+                        },
+                        {
+                            "opponent": "Alkmaar",
+                            "homeAway": "away",
+                            "score": "3-4",
+                            "goalsFor": 3,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1794152700,
+                            "sourceMatchId": "5781798"
+                        },
+                        {
+                            "opponent": "Rotterdam City",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1793547900,
+                            "sourceMatchId": "5781789"
+                        },
+                        {
+                            "opponent": "Nijmegen",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1792935000,
+                            "sourceMatchId": "5781777"
+                        }
+                    ]
+                },
+                {
+                    "rank": 12,
+                    "teamName": "Zwolle",
+                    "played": 14,
+                    "won": 4,
+                    "drawn": 4,
+                    "lost": 6,
+                    "goalsFor": 17,
+                    "goalsAgainst": 26,
+                    "goalDifference": -9,
+                    "points": 16,
+                    "form": "DWDWD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Alkmaar",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795967100,
+                            "sourceMatchId": "5781813"
+                        },
+                        {
+                            "opponent": "Velsen",
+                            "homeAway": "away",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1795291200,
+                            "sourceMatchId": "5781807"
+                        },
+                        {
+                            "opponent": "Tilburg",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1793991600,
+                            "sourceMatchId": "5781802"
+                        },
+                        {
+                            "opponent": "Den Haag",
+                            "homeAway": "home",
+                            "score": "1-0",
+                            "goalsFor": 1,
+                            "goalsAgainst": 0,
+                            "result": "W",
+                            "timestamp": 1793531700,
+                            "sourceMatchId": "5781792"
+                        },
+                        {
+                            "opponent": "Utrecht",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1792852200,
+                            "sourceMatchId": "5781784"
+                        }
+                    ]
+                },
+                {
+                    "rank": 13,
+                    "teamName": "Utrecht",
+                    "played": 14,
+                    "won": 4,
+                    "drawn": 3,
+                    "lost": 7,
+                    "goalsFor": 27,
+                    "goalsAgainst": 40,
+                    "goalDifference": -13,
+                    "points": 15,
+                    "form": "WLLLD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Den Haag",
+                            "homeAway": "away",
+                            "score": "4-3",
+                            "goalsFor": 4,
+                            "goalsAgainst": 3,
+                            "result": "W",
+                            "timestamp": 1795950900,
+                            "sourceMatchId": "5781821"
+                        },
+                        {
+                            "opponent": "Leeuwarden",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795283100,
+                            "sourceMatchId": "5781811"
+                        },
+                        {
+                            "opponent": "Nijmegen",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1794164400,
+                            "sourceMatchId": "5781795"
+                        },
+                        {
+                            "opponent": "Velsen",
+                            "homeAway": "away",
+                            "score": "2-4",
+                            "goalsFor": 2,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1793539800,
+                            "sourceMatchId": "5781790"
+                        },
+                        {
+                            "opponent": "Zwolle",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1792852200,
+                            "sourceMatchId": "5781784"
+                        }
+                    ]
+                },
+                {
+                    "rank": 14,
+                    "teamName": "Nijmegen",
+                    "played": 14,
+                    "won": 3,
+                    "drawn": 5,
+                    "lost": 6,
+                    "goalsFor": 21,
+                    "goalsAgainst": 26,
+                    "goalDifference": -5,
+                    "points": 14,
+                    "form": "LLWLD",
+                    "lastMatches": [
+                        {
+                            "opponent": "Enschede",
+                            "homeAway": "home",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795978800,
+                            "sourceMatchId": "5781818"
+                        },
+                        {
+                            "opponent": "Eindhoven",
+                            "homeAway": "home",
+                            "score": "1-4",
+                            "goalsFor": 1,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795275000,
+                            "sourceMatchId": "5781805"
+                        },
+                        {
+                            "opponent": "Utrecht",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1794164400,
+                            "sourceMatchId": "5781795"
+                        },
+                        {
+                            "opponent": "Heerenveen",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793468700,
+                            "sourceMatchId": "5781791"
+                        },
+                        {
+                            "opponent": "Groningen",
+                            "homeAway": "home",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1792935000,
+                            "sourceMatchId": "5781777"
+                        }
+                    ]
+                },
+                {
+                    "rank": 15,
+                    "teamName": "Rotterdam City",
+                    "played": 14,
+                    "won": 3,
+                    "drawn": 4,
+                    "lost": 7,
+                    "goalsFor": 24,
+                    "goalsAgainst": 36,
+                    "goalDifference": -12,
+                    "points": 13,
+                    "form": "DLLWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Leeuwarden",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1795896000,
+                            "sourceMatchId": "5781819"
+                        },
+                        {
+                            "opponent": "Alkmaar",
+                            "homeAway": "home",
+                            "score": "1-5",
+                            "goalsFor": 1,
+                            "goalsAgainst": 5,
+                            "result": "L",
+                            "timestamp": 1795354200,
+                            "sourceMatchId": "5781810"
+                        },
+                        {
+                            "opponent": "Den Haag",
+                            "homeAway": "away",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1794073500,
+                            "sourceMatchId": "5781799"
+                        },
+                        {
+                            "opponent": "Groningen",
+                            "homeAway": "away",
+                            "score": "3-2",
+                            "goalsFor": 3,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1793547900,
+                            "sourceMatchId": "5781789"
+                        },
+                        {
+                            "opponent": "Amsterdam",
+                            "homeAway": "home",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1792943100,
+                            "sourceMatchId": "5781778"
+                        }
+                    ]
+                },
+                {
+                    "rank": 16,
+                    "teamName": "Velsen",
+                    "played": 14,
+                    "won": 2,
+                    "drawn": 4,
+                    "lost": 8,
+                    "goalsFor": 19,
+                    "goalsAgainst": 29,
+                    "goalDifference": -10,
+                    "points": 10,
+                    "form": "LLDWL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Rotterdam District",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1795879800,
+                            "sourceMatchId": "5781816"
+                        },
+                        {
+                            "opponent": "Zwolle",
+                            "homeAway": "home",
+                            "score": "1-3",
+                            "goalsFor": 1,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795291200,
+                            "sourceMatchId": "5781807"
+                        },
+                        {
+                            "opponent": "Sittard",
+                            "homeAway": "away",
+                            "score": "2-2",
+                            "goalsFor": 2,
+                            "goalsAgainst": 2,
+                            "result": "D",
+                            "timestamp": 1794065400,
+                            "sourceMatchId": "5781801"
+                        },
+                        {
+                            "opponent": "Utrecht",
+                            "homeAway": "home",
+                            "score": "4-2",
+                            "goalsFor": 4,
+                            "goalsAgainst": 2,
+                            "result": "W",
+                            "timestamp": 1793539800,
+                            "sourceMatchId": "5781790"
+                        },
+                        {
+                            "opponent": "Deventer",
+                            "homeAway": "away",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792778400,
+                            "sourceMatchId": "5781781"
+                        }
+                    ]
+                },
+                {
+                    "rank": 17,
+                    "teamName": "Den Haag",
+                    "played": 14,
+                    "won": 2,
+                    "drawn": 3,
+                    "lost": 9,
+                    "goalsFor": 19,
+                    "goalsAgainst": 32,
+                    "goalDifference": -13,
+                    "points": 9,
+                    "form": "LLWLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Utrecht",
+                            "homeAway": "home",
+                            "score": "3-4",
+                            "goalsFor": 3,
+                            "goalsAgainst": 4,
+                            "result": "L",
+                            "timestamp": 1795950900,
+                            "sourceMatchId": "5781821"
+                        },
+                        {
+                            "opponent": "Amsterdam",
+                            "homeAway": "away",
+                            "score": "0-3",
+                            "goalsFor": 0,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1795354200,
+                            "sourceMatchId": "5781804"
+                        },
+                        {
+                            "opponent": "Rotterdam City",
+                            "homeAway": "home",
+                            "score": "3-1",
+                            "goalsFor": 3,
+                            "goalsAgainst": 1,
+                            "result": "W",
+                            "timestamp": 1794073500,
+                            "sourceMatchId": "5781799"
+                        },
+                        {
+                            "opponent": "Zwolle",
+                            "homeAway": "away",
+                            "score": "0-1",
+                            "goalsFor": 0,
+                            "goalsAgainst": 1,
+                            "result": "L",
+                            "timestamp": 1793531700,
+                            "sourceMatchId": "5781792"
+                        },
+                        {
+                            "opponent": "Heerenveen",
+                            "homeAway": "home",
+                            "score": "2-3",
+                            "goalsFor": 2,
+                            "goalsAgainst": 3,
+                            "result": "L",
+                            "timestamp": 1792868400,
+                            "sourceMatchId": "5781779"
+                        }
+                    ]
+                },
+                {
+                    "rank": 18,
+                    "teamName": "Tilburg",
+                    "played": 14,
+                    "won": 0,
+                    "drawn": 4,
+                    "lost": 10,
+                    "goalsFor": 13,
+                    "goalsAgainst": 43,
+                    "goalDifference": -30,
+                    "points": 4,
+                    "form": "DLDLL",
+                    "lastMatches": [
+                        {
+                            "opponent": "Groningen",
+                            "homeAway": "away",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1795806000,
+                            "sourceMatchId": "5781815"
+                        },
+                        {
+                            "opponent": "Enschede",
+                            "homeAway": "away",
+                            "score": "1-2",
+                            "goalsFor": 1,
+                            "goalsAgainst": 2,
+                            "result": "L",
+                            "timestamp": 1795346100,
+                            "sourceMatchId": "5781812"
+                        },
+                        {
+                            "opponent": "Zwolle",
+                            "homeAway": "home",
+                            "score": "1-1",
+                            "goalsFor": 1,
+                            "goalsAgainst": 1,
+                            "result": "D",
+                            "timestamp": 1793991600,
+                            "sourceMatchId": "5781802"
+                        },
+                        {
+                            "opponent": "Eindhoven",
+                            "homeAway": "away",
+                            "score": "0-7",
+                            "goalsFor": 0,
+                            "goalsAgainst": 7,
+                            "result": "L",
+                            "timestamp": 1793468700,
+                            "sourceMatchId": "5781793"
+                        },
+                        {
+                            "opponent": "Leeuwarden",
+                            "homeAway": "home",
+                            "score": "1-6",
+                            "goalsFor": 1,
+                            "goalsAgainst": 6,
+                            "result": "L",
+                            "timestamp": 1792860300,
+                            "sourceMatchId": "5781785"
                         }
                     ]
                 }

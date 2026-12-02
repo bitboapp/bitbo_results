@@ -1,5 +1,5 @@
 {
-  "label": "Live ⚽️",
+  "label": "Leagues",
   "check-sum": "f024557fa862b108515bd23215fa8054a1bd71a04cb30c090670ee46cc01995d",
   "events": [
     {
@@ -296,8 +296,8 @@
       "awayFlag": "✈️",
       "timestamp": 1796234400,
       "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "awayScore": 4,
+      "isFinished": true
     },
     {
       "id": 418,
@@ -306,9 +306,9 @@
       "awayTeam": "South London Eagles",
       "awayFlag": "✈️",
       "timestamp": 1796239800,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 419,
@@ -317,9 +317,9 @@
       "awayTeam": "Wearside Red",
       "awayFlag": "✈️",
       "timestamp": 1796239800,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 420,
@@ -328,9 +328,9 @@
       "awayTeam": "Yorkshire Leeds",
       "awayFlag": "✈️",
       "timestamp": 1796239800,
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "isFinished": false
+      "isFinished": true
     },
     {
       "id": 421,
@@ -339,9 +339,9 @@
       "awayTeam": "North London Red",
       "awayFlag": "✈️",
       "timestamp": 1796242500,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 1,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 422,
@@ -350,9 +350,9 @@
       "awayTeam": "Manchester Red",
       "awayFlag": "✈️",
       "timestamp": 1796242500,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 423,
@@ -361,9 +361,9 @@
       "awayTeam": "Madrid Red White",
       "awayFlag": "✈️",
       "timestamp": 1796243400,
-      "homeScore": 0,
-      "awayScore": 0,
-      "isFinished": false
+      "homeScore": 2,
+      "awayScore": 1,
+      "isFinished": true
     },
     {
       "id": 424,
@@ -478,7 +478,7 @@
     {
       "id": 434,
       "homeFlag": "🏠",
-      "homeTeam": "Nacional",
+      "homeTeam": "Funchal Madeira",
       "awayTeam": "Lisbon Red",
       "awayFlag": "✈️",
       "timestamp": 1796484600,

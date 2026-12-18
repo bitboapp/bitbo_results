@@ -1,32 +1,32 @@
 {
-  "updated": 1795463866,
+  "updated": 1797627361,
   "announcements": [
     {
       "id": "2026-11-23-2047",
       "audience": "all",
-      "start": "2026-11-23",
-      "end": "2026-12-31",
+      "start": "2026-12-17",
+      "end": "2027-01-31",
       "action": "redeem",
-      "code": "SWEKIT1MONTH",
+      "code": "PRO1M",
       "title": {
-        "tr": "Plus 1 ay ücretsiz",
-        "en": "Try Plus free for 1 month",
-        "de": "Plus 1 Monat gratis",
-        "fr": "Plus gratuit pendant 1 mois",
-        "it": "Plus gratis per 1 mese",
-        "es": "Plus gratis durante 1 mes",
-        "pt": "Plus grátis durante 1 mês",
-        "pt_BR": "Plus grátis por 1 mês"
+        "tr": "Pro 1 ay ücretsiz",
+        "en": "Try Pro free for 1 month",
+        "de": "Pro 1 Monat gratis",
+        "fr": "Pro gratuit pendant 1 mois",
+        "it": "Pro gratis per 1 mese",
+        "es": "Pro gratis durante 1 mes",
+        "pt": "Pro grátis durante 1 mês",
+        "pt_BR": "Pro grátis por 1 mês"
       },
       "body": {
-        "en": "Unlimited shirts and encrypted backups. It ends on its own, with no charge.",
-        "tr": "Sınırsız forma ve şifreli yedek. Süre bitince kendiliğinden sona erer, ücret alınmaz.",
-        "de": "Unbegrenzt Trikots und verschlüsselte Backups. Endet automatisch, ohne Kosten.",
-        "fr": "Maillots illimités et sauvegardes chiffrées. Se termine tout seul, sans frais.",
-        "it": "Maglie illimitate e backup cifrati. Termina da solo, senza costi.",
-        "es": "Camisetas ilimitadas y copias cifradas. Termina solo, sin ningún cargo.",
-        "pt": "Camisolas ilimitadas e cópias encriptadas. Termina automaticamente, sem custos.",
-        "pt_BR": "Camisas ilimitadas e backups criptografados. Termina sozinho, sem cobrança."
+        "tr": "Sınırsız forma, daha fazla fotoğraf ve şifreli yedek. 1 ay sonra yıllık yenilenir, istediğin an iptal et.",
+        "en": "Unlimited shirts, more photos and encrypted backups. Renews yearly after 1 month, cancel anytime",
+        "de": "Unbegrenzt Trikots, mehr Fotos und verschlüsselte Backups. Nach 1 Monat jährlich, jederzeit kündbar",
+        "fr": "Maillots illimités, plus de photos et sauvegardes chiffrées. Annuel après 1 mois, résiliable à tout moment",
+        "it": "Maglie illimitate, più foto e backup cifrati. Dopo 1 mese si rinnova ogni anno, disdici quando vuoi",
+        "es": "Camisetas ilimitadas, más fotos y copias cifradas. Tras 1 mes se renueva cada año, cancela cuando quieras",
+        "pt": "Camisolas ilimitadas, mais fotos e cópias encriptadas. Após 1 mês renova anualmente, cancela quando quiseres",
+        "pt_BR": "Camisas ilimitadas, mais fotos e backups criptografados. Após 1 mês renova anualmente, cancele quando quiser"
       },
       "button": {
         "tr": "Kodu kullan",

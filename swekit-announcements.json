@@ -1,32 +1,32 @@
 {
-  "updated": 1797627851,
+  "updated": 1798590896,
   "announcements": [
     {
-      "id": "2026-12-18",
-      "audience": "all",
-      "start": "2026-12-17",
-      "end": "2027-01-31",
+      "id": "2026-12-30-0125",
+      "audience": "free",
+      "start": "2026-12-30",
+      "end": "2027-03-31",
       "action": "redeem",
-      "code": "PRO1M",
+      "code": "PRO2",
       "title": {
-        "tr": "Pro 1 ay ücretsiz",
-        "en": "Try Pro free for 1 month",
-        "de": "Pro 1 Monat gratis",
-        "fr": "Pro gratuit pendant 1 mois",
-        "it": "Pro gratis per 1 mese",
-        "es": "Pro gratis durante 1 mes",
-        "pt": "Pro grátis durante 1 mês",
-        "pt_BR": "Pro grátis por 1 mês"
+        "tr": "Pro 2 hafta ücretsiz",
+        "en": "Try Pro free for 2 weeks",
+        "de": "Pro 2 Wochen gratis",
+        "fr": "Pro gratuit pendant 2 semaines",
+        "it": "Pro gratis per 2 settimane",
+        "es": "Pro gratis durante 2 semanas",
+        "pt": "Pro grátis durante 2 semanas",
+        "pt_BR": "Pro grátis por 2 semanas"
       },
       "body": {
-        "tr": "Sınırsız forma, daha fazla fotoğraf ve şifreli yedek. 1 ay sonra yıllık yenilenir, istediğin an iptal et.",
-        "en": "Unlimited shirts, more photos and encrypted backups. Renews yearly after 1 month, cancel anytime",
-        "de": "Unbegrenzt Trikots, mehr Fotos und verschlüsselte Backups. Nach 1 Monat jährlich, jederzeit kündbar",
-        "fr": "Maillots illimités, plus de photos et sauvegardes chiffrées. Annuel après 1 mois, résiliable à tout moment",
-        "it": "Maglie illimitate, più foto e backup cifrati. Dopo 1 mese si rinnova ogni anno, disdici quando vuoi",
-        "es": "Camisetas ilimitadas, más fotos y copias cifradas. Tras 1 mes se renueva cada año, cancela cuando quieras",
-        "pt": "Camisolas ilimitadas, mais fotos e cópias encriptadas. Após 1 mês renova anualmente, cancela quando quiseres",
-        "pt_BR": "Camisas ilimitadas, mais fotos e backups criptografados. Após 1 mês renova anualmente, cancele quando quiser"
+        "tr": "Tüm Pro özelliklerini dene. Sonra yıllık yenilenir, istediğin an iptal et.",
+        "en": "Try all Pro features. Then renews yearly, cancel anytime.",
+        "de": "Teste alle Pro-Funktionen. Danach jährlich, jederzeit kündbar.",
+        "fr": "Essaie toutes les fonctions Pro. Puis annuel, résiliable à tout moment",
+        "it": "Prova tutte le funzioni Pro. Poi si rinnova ogni anno, disdici quando vuoi.",
+        "es": "Prueba todas las funciones Pro. Luego se renueva cada año, cancela cuando quieras.",
+        "pt": "Experimenta todas as funções Pro. Depois renova anualmente, cancela quando quiseres",
+        "pt_BR": "Experimente todos os recursos Pro. Depois renova anualmente, cancele quando quiser."
       },
       "button": {
         "tr": "Kodu kullan",
